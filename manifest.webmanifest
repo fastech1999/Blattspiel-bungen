@@ -1,0 +1,17 @@
+{
+  "name": "Noten lesen üben",
+  "short_name": "Noten lesen",
+  "description": "Noten und Gitarrenakkorde im Tempo lesen üben. Läuft offline, sendet nichts.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fef7ff",
+  "theme_color": "#1b3a5c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
